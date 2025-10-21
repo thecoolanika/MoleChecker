@@ -1,0 +1,8 @@
+
+{
+  "name": "MoleScope AI",
+  "description": "An AI-powered app to help you scan, track, and assess skin moles over time using your smartphone's camera. Get AI-driven insights and track changes monthly. This is not a medical device.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
