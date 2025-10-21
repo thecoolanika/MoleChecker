@@ -5,7 +5,7 @@ import { MoleScanner } from './components/MoleScanner';
 import { MoleHistory } from './components/MoleHistory';
 import { Disclaimer } from './components/Disclaimer';
 import type { MoleScan } from './types';
-import { analyzeMoleImage } from './services/geminiService';
+import { analyzeMoleImage } from './services/checker';
 
 const App: React.FC = () => {
   const [scans, setScans] = useState<MoleScan[]>([]);
